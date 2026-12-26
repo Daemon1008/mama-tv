@@ -1,0 +1,69 @@
+# Собирает программу передач и проверяет каналы. Результат лежит в ветке guide, список каналов не трогает.
+name: Программа и проверка каналов
+on:
+  schedule:
+    - cron: '20 1,7,13,19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [channels.m3u, .github/**]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: daily
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Прошлые результаты
+        run: |
+          mkdir out
+          for f in guide.json status.json; do
+            git fetch -q origin guide && git show "FETCH_HEAD:$f" > "out/$f" 2>/dev/null || rm -f "out/$f"
+          done
+
+      - name: Программа передач
+        id: guide
+        continue-on-error: true
+        run: python3 .github/guide.py channels.m3u out/guide.json
+
+      - name: Проверка каналов
+        continue-on-error: true
+        run: |
+          node .github/check.mjs channels.m3u --json results.json | tail -1
+          node .github/report.mjs results.json out/status.json message.md
+
+      - name: Сохранить в ветку guide
+        run: |
+          cd out
+          git init -q -b guide
+          git add -A
+          git -c user.name=mama-tv -c user.email=actions@users.noreply.github.com commit -q -m "Программа передач и состояние каналов"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" guide
+
+      - name: Написать хозяину, если что-то изменилось
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f message.md ] || exit 0
+          echo "@${{ github.repository_owner }}" >> message.md
+          open=$(gh issue list --state open --search 'in:title "Каналы Мамино ТВ"' --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file message.md
+            if grep -q 'снова открываются' message.md; then gh issue close "$open"; fi
+          elif ! grep -q 'снова открываются' message.md; then
+            gh issue create --title "Каналы Мамино ТВ: есть неработающие" --body-file message.md
+          fi
+
+      - name: Сообщить, если программа не собралась
+        if: steps.guide.outcome == 'failure'
+        run: exit 1
