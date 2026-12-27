@@ -337,3 +337,34 @@ https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=YM
 https://bl.rutube.ru/livestream/775b7b3039bd50eed12667e5179e7e82/index.m3u8?s=tcFQ-qo7hakTERXOnPLDYg&e=2098384334&scheme=https
 #EXTINF:-1 group-title="Детям",Сказка FM
 https://bl.rutube.ru/livestream/3aa8bad61ee2d41d3d00528ef5c21f61/index.m3u8?s=p9qopVq10uKd3gvZdWQ1Hg&e=2098384334&scheme=https
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/dom-kino.png" group-title="Кино и сериалы",Дом кино
+http://edge02.cdn.omxx.net/live/ru/ru/unit/dom_kino/index.m3u8
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+https://streaming.televizor-24-tochka.ru/live/44.m3u8
+https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/dom-kino-premium-hd.png" group-title="Кино и сериалы",Дом кино HD
+http://edge02.cdn.omxx.net/live/ru/ru/unit/dom_kino_premium_hd/index.m3u8
+http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/pobeda.png" group-title="Кино и сериалы",Победа
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
+https://streaming.televizor-24-tochka.ru/live/43.m3u8
+https://streaming.thestream.cyou/live/43.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/vremya.png" group-title="Познавательные",Время
+http://31.148.48.15/Vremya/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/telekafe.png" group-title="Дом и здоровье",Телекафе
+http://31.148.48.15/Telecafe/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="Кино и сериалы",Amedia Hit
+http://185.121.1.163:8083/AmediaHit/index.m3u8
+http://31.148.48.15/Amedia_HIT_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/bober.png" group-title="Дом и здоровье",Бобёр
+https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
+http://88.212.15.50/live/test_bober/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="Познавательные",Моя планета
+http://31.148.48.15/Moya_Planeta_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/poehali.png" group-title="Познавательные",Поехали!
+http://31.148.48.15/Poehali/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="Кино и сериалы",Amedia Premium
+http://31.148.48.15/Amedia_Premium_HD/index.m3u8
