@@ -284,3 +284,24 @@ https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=hSHgFdf8_9u-ym387_mLkw&e=2098271660&scheme=https
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-logo="https://i.imgur.com/QhdxNsB.png" guide="m1global" group-title="Спорт",MMA-TV
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+# ---------- Добавлены 27.12.2026: в конце, чтобы не сдвинулись номера остальных ----------
+#EXTINF:-1 guide="detekt-kd" group-title="Кино и сериалы",Детективы
+https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=4o8swKjKuV09PpY91nnksg&e=2098383110&scheme=https
+#EXTINF:-1 guide="kinozelezo" group-title="Кино и сериалы",Киножелезо
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=mDQggRZr8heRvhN53Po8Yw&e=2098383149&scheme=https
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-epic-media-plus.png" guide="epic-media-plus" group-title="Кино и сериалы",EPIC Кино
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=-ZEoowqSMgx4-RavTgMrew&e=2098383109&scheme=https
+#EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-epic-media-love.png" guide="epic-media-love" group-title="Кино и сериалы",EPIC Любовь
+https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=vVFYuxsoun1gXAaqPGFhEg&e=2098383109&scheme=https
+#EXTINF:-1 tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" guide="smotrim-100-k-odnomu" group-title="Развлечения",Сто к одному
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1 guide="78kanal" group-title="Познавательные",Телеканал 78
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=nFcpOSMyCWoE3uboS6avAw&e=2098383111&scheme=https
+#EXTINF:-1 guide="almaty" group-title="Казахстан",Алматы ТВ
+https://stream.qazcdn.net/kf5mevv/gyGP1ZhSAq/index.m3u8
+#EXTINF:-1 group-title="Спорт",QazSport 2
+https://qazsporttv-stream.qazcdn.com/qazsporttv2/qazsporttv2/playlist.m3u8
+#EXTINF:-1 group-title="Музыка",Супердискотека 90-х
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=-aWMazc9ioT5YYtSp-lFcg&e=2098383237&scheme=https
+#EXTINF:-1 group-title="Музыка",ММТВ
+https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=xorxxeGb2RZkJu6FfE9yjQ&e=2098383238&scheme=https
