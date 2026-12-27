@@ -135,6 +135,8 @@ https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Novoetelevidenie.kz" tvg-logo="https://i.imgur.com/mmKWrWs.png" guide="novoe-televidenie" group-title="Казахстан",Новое ТВ
 https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
+#EXTINF:-1 tvg-logo="https://tv7.kz/wp-content/uploads/2026/09/logo.png" guide="tv7.kz" web="#tv7-player" group-title="Казахстан",7 канал
+https://tv7.kz/kz/
 # ---------- Кино и сериалы ----------
 #EXTINF:-1 tvg-id="" guide="kinolaffka" group-title="Кино и сериалы",Кинолаффка
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=vTjjTNJrtLvNVImv6q3hVA&e=2098271294&scheme=https

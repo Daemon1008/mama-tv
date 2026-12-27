@@ -21,7 +21,7 @@ export function parse(text) {
       opt = {};
       const attr = k => (l.match(new RegExp(k + '="([^"]*)"')) || [])[1] || '';
       cur = { id: attr('tvg-id'), logo: attr('tvg-logo'), group: attr('group-title'),
-        name: l.replace(/^#EXTINF:[^,"]*(?:"[^"]*"[^,"]*)*,/, '').trim(), ua: attr('http-user-agent'), ref: attr('http-referrer') };
+        name: l.replace(/^#EXTINF:[^,"]*(?:"[^"]*"[^,"]*)*,/, '').trim(), ua: attr('http-user-agent'), ref: attr('http-referrer'), web: attr('web') };
     } else if (l.startsWith('#EXTVLCOPT') && cur) {
       const m = l.match(/http-(user-agent|referrer)=(.*)/);
       if (m) opt[m[1] === 'referrer' ? 'ref' : 'ua'] = m[2].trim();
@@ -72,6 +72,8 @@ function codecs(b) {
 async function probe(c, sample = SAMPLE) {
   if (!/^https?:/.test(c.url)) return { ok: false, why: 'не http-адрес' };
   let r = await get(c.url, c); if (r.err) return { ok: false, why: r.err };
+  // A page of the broadcaster's site: it is enough that the player is still in its place.
+  if (c.web) return r.body.includes(c.web.replace(/^[#.]/, '')) ? { ok: true, kind: 'страница' } : { ok: false, why: 'на странице нет плеера' };
   if (r.body.includes('<MPD')) return { ok: true, kind: 'dash' };
   if (!r.body.includes('#EXTINF') && !r.body.includes('#EXT-X-STREAM-INF'))
     return r.n > 200_000 && !/html|text/.test(r.type) ? { ok: true, kind: 'ts', speed: r.n * 8 / r.dt / 1000 } : { ok: false, why: 'это не видео' };

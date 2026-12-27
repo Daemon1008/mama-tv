@@ -5,9 +5,10 @@
 
 Берёт большую открытую программу (EPGX.net) и оставляет в ней только каналы из списка.
 Какой канал искать, написано в списке: #EXTINF:-1 ... guide="rossia1",Россия 1
+guide="tv7.kz" значит, что программа берётся с сайта самого канала: в общей она неточная.
 Время хранится в минутах от 1970 года по Гринвичу, телевизор сам показывает его по-местному.
 """
-import datetime, gzip, io, json, re, sys, time, urllib.request
+import datetime, gzip, html, io, json, re, sys, time, urllib.request
 import xml.etree.ElementTree as xml
 
 SOURCE = 'https://iptvx.one/EPG_LITE'
@@ -34,8 +35,9 @@ def minutes(stamp):
 
 def clean(title):
     title = re.sub(r'^[^\w«"(]+', '', title.strip())           # marks such as "live"
-    series = re.match(r'(т/с|м/с|д/с)\s', title)
-    title = re.sub(r'^(т/с|х/ф|м/ф|м/с|д/ф|д/с)\s+', '', title)
+    series = re.match(r'(т/с|м/с|д/с)\s', title, re.I)
+    title = re.sub(r'^(т/с|х/ф|м/ф|м/с|д/ф|д/с)\s+', '', title, flags=re.I)
+    title = re.sub(r'^«([^«»]*)»$', r'\1', title)
     title = title.split('┊')[0].strip()                        # episode numbers
     if series:
         title = re.sub(r'\s*\([^()]*\)$', '', title)           # episode names
@@ -71,15 +73,41 @@ def build(stream, want, now):
     return out
 
 
+def download(address):
+    ask = urllib.request.Request(address, headers={'User-Agent': 'Mozilla/5.0', 'Accept-Encoding': 'identity'})
+    return urllib.request.urlopen(ask, timeout=120).read()
+
+
+def tv7(now):
+    """The channel's own site: a week of shows, each with its exact start."""
+    page = download('https://tv7.kz/ru/schedule/').decode('utf-8', 'replace')
+    found = re.findall(r'data-ts="?(\d+).*?class="?sched-title"?[^>]*>([^<]*)', page, re.S)
+    line = []
+    for start, title in sorted((int(ts) // 60, clean(html.unescape(title))) for ts, title in found):
+        if now - 24 * 60 < start < now + AFTER and not (line and line[-1][1] == title):
+            line.append([start, title])
+    return line + [[line[-1][0] + 120, '']] if line else []
+
+
+SITES = {'tv7.kz': tv7}
+
+
 def main():
     want = wanted(open(sys.argv[1], encoding='utf-8').read())
     if len(sys.argv) > 3:
         packed = open(sys.argv[3], 'rb').read()
     else:
-        ask = urllib.request.Request(SOURCE, headers={'User-Agent': 'Mozilla/5.0', 'Accept-Encoding': 'identity'})
-        packed = urllib.request.urlopen(ask, timeout=120).read()
+        packed = download(SOURCE)
     now = int(time.time()) // 60
     channels = build(gzip.open(io.BytesIO(packed)), want, now)
+    for site, read in SITES.items():
+        try:
+            line = read(now) if site in want else []
+        except Exception as e:                                 # the others must not suffer
+            print(f'{site}: {e}')
+            line = []
+        for name in want.get(site, []) if line else []:
+            channels[name] = line
     covered = [n for n, rows in channels.items() if any(a <= now for a, _ in rows)]
     everyone = [n for names in want.values() for n in names]
     print(f'Каналов с программой: {len(covered)} из {len(everyone)}')
