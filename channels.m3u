@@ -313,3 +313,27 @@ https://qazsporttv-stream.qazcdn.com/qazsporttv3/qazsporttv3/playlist.m3u8
 https://stream.qazcdn.net/yq3zvob/1kQsACxNuz/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/balapan.png" group-title="Детям",Balapan International
 https://qazaqstantv-stream.qazcdn.com/international/balapan/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/prodvizhenie.png" guide="prodvizhenie" group-title="Развлечения",Продвижение
+https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=mcw8RBCcrOronAdTKfsNyg&e=2098384972&scheme=https
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/sojuzny.png" guide="sojuzny" group-title="Кино и сериалы",Союзный
+https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/sankt-peterburg.png" guide="sankt-peterburg" group-title="Познавательные",Санкт-Петербург
+https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/krasnaya-linia.png" guide="krasnaya-linia" group-title="Познавательные",Красная линия
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/rbk.png" guide="rbk" group-title="Новости",РБК
+https://online-video.rbc.ru/online/rbctv.m3u8
+https://online-video.rbc.ru/spb/rbctv_spb.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/soyuz.png" guide="soyuz" group-title="Познавательные",Союз
+https://bl.rutube.ru/livestream/80b308e455f2aceb498e5dccd58ca050/index.m3u8?s=24G30raSoB9-vBIa4uOnwg&e=2098384334&scheme=https
+#EXTINF:-1 group-title="Познавательные",Первый библиотечный
+https://bl.rutube.ru/livestream/0ec51e679d76f100fc9143dca1e8a197/index.m3u8?s=46yz-NME82wd_IgiOdk4gg&e=2098384501&scheme=https
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/pro-business.png" guide="pro-business" group-title="Познавательные",Про Бизнес
+https://bl.rutube.ru/livestream/6cf7ef6babbb4bb2e9b97961f831034c/index.m3u8?s=2Gcz5I-qSbJFy_TgMBWJiw&e=2098384335&scheme=https
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/voleybol.png" guide="voleybol" group-title="Спорт",Волейбол
+https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=YMNooR9HikPxYEm-aX-lnQ&e=2098384500&scheme=https
+#EXTINF:-1 group-title="Музыка",Ретро Хит
+https://bl.rutube.ru/livestream/775b7b3039bd50eed12667e5179e7e82/index.m3u8?s=tcFQ-qo7hakTERXOnPLDYg&e=2098384334&scheme=https
+#EXTINF:-1 group-title="Детям",Сказка FM
+https://bl.rutube.ru/livestream/3aa8bad61ee2d41d3d00528ef5c21f61/index.m3u8?s=p9qopVq10uKd3gvZdWQ1Hg&e=2098384334&scheme=https
