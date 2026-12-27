@@ -307,20 +307,6 @@ https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=-a
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=xorxxeGb2RZkJu6FfE9yjQ&e=2098383238&scheme=https
 #EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/qazaqstan-int.png" group-title="Казахстан",Qazaqstan International
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/altai-kz.png" guide="altai-kz" group-title="Области Казахстана",Алтай (Усть-Каменогорск)
-https://stream.kaztrk.kz/regional/oskementv/index.m3u8
-#EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/ertis.png" guide="ertis" group-title="Области Казахстана",Ертіс (Павлодар)
-https://stream.kaztrk.kz/regional/pavlodartv/index.m3u8
-#EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/jambyl-kz.png" guide="jambyl-kz" group-title="Области Казахстана",Жамбыл (Тараз)
-https://stream.kaztrk.kz/regional/taraztv/index.m3u8
-#EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/ontustik.png" guide="ontustik" group-title="Области Казахстана",Оңтүстік (Шымкент)
-https://stream.kaztrk.kz/regional/shymkenttv/index.m3u8
-#EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/qostanai-kz.png" guide="qostanai-kz" group-title="Области Казахстана",Қостанай
-https://stream.kaztrk.kz/regional/kostanaytv/index.m3u8
-#EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/qyzyljar.png" guide="qyzyljar" group-title="Области Казахстана",Қызылжар (Петропавловск)
-https://stream.kaztrk.kz/regional/petropavltv/index.m3u8
-#EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/saryarqa.png" guide="saryarqa" group-title="Области Казахстана",Сарыарқа (Караганда)
-https://stream.kaztrk.kz/regional/karagandytv/index.m3u8
 #EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/kazsport.png" group-title="Спорт",QazSport 3
 https://qazsporttv-stream.qazcdn.com/qazsporttv3/qazsporttv3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://aidoseg.github.io/qazaqiptv/picons/sport-plus-kz.png" group-title="Спорт",Sport Plus Qazaqstan
