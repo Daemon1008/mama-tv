@@ -1,0 +1,478 @@
+{
+ "Первый канал": {
+  "seen": true,
+  "failed": 0
+ },
+ "Россия 1": {
+  "seen": true,
+  "failed": 0
+ },
+ "НТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "Пятый канал": {
+  "seen": true,
+  "failed": 0
+ },
+ "Россия Культура": {
+  "seen": true,
+  "failed": 0
+ },
+ "РЕН ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "СТС": {
+  "seen": true,
+  "failed": 0
+ },
+ "ТНТ": {
+  "seen": true,
+  "failed": 0
+ },
+ "ТВ-3": {
+  "seen": true,
+  "failed": 0
+ },
+ "ТВ Центр": {
+  "seen": true,
+  "failed": 0
+ },
+ "Мир": {
+  "seen": true,
+  "failed": 0
+ },
+ "Звезда": {
+  "seen": true,
+  "failed": 0
+ },
+ "Домашний": {
+  "seen": true,
+  "failed": 0
+ },
+ "Пятница!": {
+  "seen": true,
+  "failed": 0
+ },
+ "Суббота!": {
+  "seen": true,
+  "failed": 0
+ },
+ "Ю": {
+  "seen": true,
+  "failed": 0
+ },
+ "РТР-Планета": {
+  "seen": true,
+  "failed": 0
+ },
+ "Спас": {
+  "seen": true,
+  "failed": 0
+ },
+ "ОТР": {
+  "seen": true,
+  "failed": 0
+ },
+ "Qazaqstan": {
+  "seen": true,
+  "failed": 0
+ },
+ "Хабар": {
+  "seen": false,
+  "failed": 26
+ },
+ "24KZ": {
+  "seen": false,
+  "failed": 26
+ },
+ "КТК": {
+  "seen": true,
+  "failed": 0
+ },
+ "31 канал": {
+  "seen": false,
+  "failed": 26
+ },
+ "Jibek Joly": {
+  "seen": true,
+  "failed": 0
+ },
+ "Abai TV": {
+  "seen": true,
+  "failed": 0
+ },
+ "Silk Way": {
+  "seen": true,
+  "failed": 0
+ },
+ "Ulytau": {
+  "seen": true,
+  "failed": 0
+ },
+ "ТДК-42": {
+  "seen": true,
+  "failed": 0
+ },
+ "Qazsport": {
+  "seen": true,
+  "failed": 0
+ },
+ "Рика ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "Новое ТВ": {
+  "seen": true,
+  "failed": 4
+ },
+ "7 канал": {
+  "seen": true,
+  "failed": 0
+ },
+ "Кинолаффка": {
+  "seen": true,
+  "failed": 0
+ },
+ "Мы": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Классика": {
+  "seen": true,
+  "failed": 0
+ },
+ "Киностудия Горького": {
+  "seen": true,
+  "failed": 0
+ },
+ "Звезда Плюс": {
+  "seen": true,
+  "failed": 0
+ },
+ "НТВ Сериал": {
+  "seen": true,
+  "failed": 0
+ },
+ "НТВ-Хит": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Сериал": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Любовь": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Мужское": {
+  "seen": true,
+  "failed": 0
+ },
+ "Честный детектив": {
+  "seen": true,
+  "failed": 0
+ },
+ "Невский": {
+  "seen": true,
+  "failed": 0
+ },
+ "Пёс": {
+  "seen": true,
+  "failed": 0
+ },
+ "Шеф": {
+  "seen": true,
+  "failed": 0
+ },
+ "Балабол": {
+  "seen": true,
+  "failed": 0
+ },
+ "Скорая помощь": {
+  "seen": true,
+  "failed": 0
+ },
+ "Первый отдел": {
+  "seen": true,
+  "failed": 0
+ },
+ "5 минут тишины": {
+  "seen": true,
+  "failed": 0
+ },
+ "НТВ Право": {
+  "seen": true,
+  "failed": 0
+ },
+ "Россия 24": {
+  "seen": true,
+  "failed": 0
+ },
+ "Мир 24": {
+  "seen": true,
+  "failed": 0
+ },
+ "Известия": {
+  "seen": true,
+  "failed": 0
+ },
+ "360°": {
+  "seen": true,
+  "failed": 0
+ },
+ "Москва 24": {
+  "seen": true,
+  "failed": 0
+ },
+ "RT Документальный": {
+  "seen": true,
+  "failed": 0
+ },
+ "Тайна": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Факты": {
+  "seen": true,
+  "failed": 0
+ },
+ "Большая Азия": {
+  "seen": true,
+  "failed": 0
+ },
+ "Неизвестная Россия": {
+  "seen": true,
+  "failed": 0
+ },
+ "РЖД ТВ": {
+  "seen": false,
+  "failed": 26
+ },
+ "Наша тема": {
+  "seen": true,
+  "failed": 0
+ },
+ "Москва Доверие": {
+  "seen": true,
+  "failed": 0
+ },
+ "Загородный": {
+  "seen": true,
+  "failed": 0
+ },
+ "НТВ Стиль": {
+  "seen": true,
+  "failed": 0
+ },
+ "Кулинар ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "Своё ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "Охотник и рыболов": {
+  "seen": true,
+  "failed": 0
+ },
+ "ТНТ4": {
+  "seen": true,
+  "failed": 0
+ },
+ "2x2": {
+  "seen": true,
+  "failed": 0
+ },
+ "Че": {
+  "seen": true,
+  "failed": 0
+ },
+ "СТС Love": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Праздник": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Ток-шоу": {
+  "seen": true,
+  "failed": 0
+ },
+ "Клюква": {
+  "seen": true,
+  "failed": 0
+ },
+ "RU.TV": {
+  "seen": true,
+  "failed": 0
+ },
+ "Муз-ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "FON Music": {
+  "seen": true,
+  "failed": 0
+ },
+ "Шансон": {
+  "seen": true,
+  "failed": 16
+ },
+ "Viva Russia": {
+  "seen": true,
+  "failed": 0
+ },
+ "Страна FM": {
+  "seen": true,
+  "failed": 0
+ },
+ "Муз Союз": {
+  "seen": true,
+  "failed": 0
+ },
+ "Патефон ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "Жар-Птица": {
+  "seen": true,
+  "failed": 0
+ },
+ "Карусель": {
+  "seen": true,
+  "failed": 0
+ },
+ "Солнце": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смотрим. Детское": {
+  "seen": true,
+  "failed": 0
+ },
+ "Смайлик ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "Радость моя": {
+  "seen": true,
+  "failed": 0
+ },
+ "Балапан": {
+  "seen": true,
+  "failed": 0
+ },
+ "Матч ТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "MMA-TV": {
+  "seen": true,
+  "failed": 0
+ },
+ "Детективы": {
+  "seen": true,
+  "failed": 0
+ },
+ "Киножелезо": {
+  "seen": true,
+  "failed": 0
+ },
+ "EPIC Кино": {
+  "seen": true,
+  "failed": 0
+ },
+ "EPIC Любовь": {
+  "seen": true,
+  "failed": 0
+ },
+ "Сто к одному": {
+  "seen": true,
+  "failed": 0
+ },
+ "Телеканал 78": {
+  "seen": true,
+  "failed": 0
+ },
+ "Алматы ТВ": {
+  "seen": false,
+  "failed": 21
+ },
+ "QazSport 2": {
+  "seen": true,
+  "failed": 0
+ },
+ "Супердискотека 90-х": {
+  "seen": true,
+  "failed": 0
+ },
+ "ММТВ": {
+  "seen": true,
+  "failed": 0
+ },
+ "Qazaqstan International": {
+  "seen": true,
+  "failed": 0
+ },
+ "QazSport 3": {
+  "seen": true,
+  "failed": 0
+ },
+ "Sport Plus Qazaqstan": {
+  "seen": false,
+  "failed": 20
+ },
+ "Balapan International": {
+  "seen": true,
+  "failed": 0
+ },
+ "Продвижение": {
+  "seen": true,
+  "failed": 0
+ },
+ "Союзный": {
+  "seen": true,
+  "failed": 0
+ },
+ "Санкт-Петербург": {
+  "seen": true,
+  "failed": 0
+ },
+ "Красная линия": {
+  "seen": true,
+  "failed": 0
+ },
+ "РБК": {
+  "seen": true,
+  "failed": 0
+ },
+ "Союз": {
+  "seen": true,
+  "failed": 0
+ },
+ "Первый библиотечный": {
+  "seen": true,
+  "failed": 0
+ },
+ "Про Бизнес": {
+  "seen": true,
+  "failed": 0
+ },
+ "Волейбол": {
+  "seen": true,
+  "failed": 0
+ },
+ "Ретро Хит": {
+  "seen": true,
+  "failed": 0
+ },
+ "Сказка FM": {
+  "seen": true,
+  "failed": 0
+ }
+}
